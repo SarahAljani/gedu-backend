@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # GEDU RAG Backend – Laravel API
 
 A fully structured RAG (Retrieval-Augmented Generation) backend for the GEDULink chatbot.
@@ -140,6 +139,3 @@ When you update data via Admin Panel (universities, programs, courses, support t
 Laravel automatically re-embeds the changed record in Qdrant — no manual PDF uploads needed.
 
 This is wired in each Model using the `KnowledgeSyncable` trait.
-=======
-# gedu-backend
->>>>>>> 11a7959814a423e7f23c92dde898a69a08088775
